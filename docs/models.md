@@ -14,7 +14,7 @@ flowchart LR
   T[Tag] -->|Characterizes| A
 ```
 
-The import on PDF p. 20 spells the relationship `Containss`. Q4 follows the conference path to tags. Q8 starts from dated journal issues instead. The adaptation counts distinct articles and uses a half-open date interval for two complete calendar years.
+Q4 follows the conference path to tags. Q8 starts from dated journal issues instead. The adaptation counts distinct articles and uses a half-open date interval for two complete calendar years.
 
 ## MongoDB · one document per article
 
