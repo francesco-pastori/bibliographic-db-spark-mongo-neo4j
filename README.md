@@ -1,4 +1,4 @@
-# Bibliographic Database · NoSQL & Big Data Analytics
+# Bibliographic Database | NoSQL & Big Data Analytics
 
 Which topics did a conference cover? Which journal issues published the most articles? How do you update an author biography embedded in several papers?
 
