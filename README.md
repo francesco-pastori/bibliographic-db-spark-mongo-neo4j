@@ -2,7 +2,7 @@
 
 Which topics did a conference cover? Which journal issues published the most articles? How do you update an author biography embedded in several papers?
 
-Our team modeled publications, researchers and venues using **Neo4j**, **MongoDB** and **PySpark**. This repository presents nine examples adapted from the [original project report](docs/Documentation.pdf).
+This project models publications, researchers and publication venues in **Neo4j** and **MongoDB** and uses **PySpark** for data analysis. This repository presents nine examples adapted from the [original project report](docs/Documentation.pdf).
 
 [Explore the data models](docs/models.md) · [Read the 108-page report](docs/Documentation.pdf)
 
@@ -16,7 +16,7 @@ Our team modeled publications, researchers and venues using **Neo4j**, **MongoDB
 
 ## Example result
 
-On the original graph of roughly 3,000 nodes, the team found **two distinct editor names** with no outgoing `Writes` relationship to a document. The report records 2,519 database hits and 64 ms for that run (Figure 2.22, PDF p. 35).
+On the original graph of roughly 3,000 nodes, the query returned **two distinct editor names** for researchers with no outgoing `Writes` relationship to a document. The report records 2,519 database hits and 64 ms for that run (Figure 2.22, PDF p. 35).
 
 ```cypher
 MATCH (r:Researcher)-[:Edits]->(:ConferenceEdition)
