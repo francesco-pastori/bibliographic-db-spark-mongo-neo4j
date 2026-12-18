@@ -2,9 +2,9 @@
 
 Which topics did a conference cover? Which journal issues published the most articles? How do you update an author biography embedded in several papers?
 
-This project models publications, researchers and publication venues in **Neo4j** and **MongoDB** and uses **PySpark** for data analysis. This repository presents nine examples adapted from the [original project report](docs/Documentation.pdf).
+This project models publications, researchers and publication venues in **Neo4j** and **MongoDB** and uses **PySpark** for data analysis. This repository presents examples adapted from the [original project report](docs/Documentation.pdf).
 
-[Explore the data models](docs/models.md) · [Read the 108-page report](docs/Documentation.pdf)
+[Explore the data models](docs/models.md) · [Read the original project report](docs/Documentation.pdf)
 
 ## Query guide
 
@@ -29,9 +29,9 @@ The original MongoDB image-count pipeline took 6 ms according to executionStats 
 
 ## Try the examples
 
-- **PySpark** · With Spark and a compatible Java runtime installed, run `spark-submit --master "local[2]" PySpark/analytics.py` from the repository root. Three assertions check synthetic data. Expected results include issue A with two articles, Italy with four editions and edition 1 with two volumes.
+- **PySpark** · With Spark and a compatible Java runtime installed, run `spark-submit --master "local[2]" PySpark/analytics.py` from the repository root. The script checks the results against synthetic data. Expected results include issue A with two articles, Italy with four editions and edition 1 with two volumes.
 - **Neo4j 5** · Run one statement at a time in Neo4j Browser against a graph matching the [documented model](docs/models.md). Edition IDs are strings.
-- **MongoDB** · In mongosh, select a test database matching the article schema and run `load("MongoDB/queries.js")`. This prints two query results. The biography update runs only when explicitly called.
+- **MongoDB** · In mongosh, select a test database matching the article schema and run `load("MongoDB/queries.js")`. This prints the query results. The biography update runs only when explicitly called.
 
 The original dataset is not included. The [model notes](docs/models.md) explain the changes from the report, including date boundaries and ranking order.
 
