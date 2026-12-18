@@ -2,7 +2,7 @@
 
 Which topics did a conference cover? Which journal issues published the most articles? How do you update an author biography embedded in several papers?
 
-Our five-person team modeled publications, researchers and venues using **Neo4j**, **MongoDB** and **PySpark**. This repository presents nine examples adapted from the [original project report](docs/Documentation.pdf) for *Systems and Methods for Big and Unstructured Data* (2022–2023).
+Our team modeled publications, researchers and venues using **Neo4j**, **MongoDB** and **PySpark**. This repository presents nine examples adapted from the [original project report](docs/Documentation.pdf).
 
 [Explore the data models](docs/models.md) · [Read the 108-page report](docs/Documentation.pdf)
 
